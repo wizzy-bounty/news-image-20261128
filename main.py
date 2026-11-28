@@ -479,10 +479,11 @@ MEDIUM = [
      "EL NINO RAINS FLOOD CITIES",
      "34 dead since August; 47,000 affected.",
      "GUARDIAN", "wave", "34", (20, 32)),
-    (12, "GERMANY", "REPORTED",
-     "RECORD EUR 556BN BUDGET PASSES",
-     "317-260 vote; EUR 210bn new borrowing.",
-     "REUTERS", "chart", "556BN", (49, 12)),
+    (12, "EUROPE", "OFFICIAL",
+     "EU DELAYS HYBRID EMISSIONS RULE TO 2030",
+     "Commission postpones the plug-in hybrid rating change "
+     "planned for Sunday.",
+     "REUTERS", "sun", "2030", (48, 12)),
     (13, "USA", "REPORTED",
      "BLACK FRIDAY ONLINE HITS $13.1BN",
      "Up 11.1%, Adobe reported Saturday.",
@@ -517,7 +518,7 @@ DATE_CHECK = [
     ("US BANK FAILURE", "closed Friday 27 Nov"),
     ("ARGENTINA PRINTING BAN", "voted Thursday"),
     ("MYANMAR SCHOOL STRIKE", "happened Thursday"),
-    ("EU BUDGET SUMMIT", "ended early Friday"),
+    ("GERMANY BUDGET", "passed Friday 27 Nov"),
 ]
 BIG_NUMBERS = [
     ("1,246", "DRONES RUSSIA SAYS DOWNED"),
