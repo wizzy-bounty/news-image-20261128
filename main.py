@@ -202,6 +202,11 @@ G["\u00b0"] = [".##..", "#..#.", "#..#.", ".##..", ".....", ".....", "....."]
 def text_w(s, scale, tracking=1):
     return len(s) * (5 + tracking) * scale - tracking * scale
 
+def _glyph_pixel(cv, px, py, scale, c, bold):
+    cv.rect(px, py, scale, scale, c)
+    if bold:
+        cv.rect(px + scale * 0.6, py, scale, scale, c)
+
 def draw_text(cv, x, y, s, scale, c, bold=False, tracking=1):
     s = s.upper()
     cx = x
@@ -210,10 +215,8 @@ def draw_text(cv, x, y, s, scale, c, bold=False, tracking=1):
         for gy, row in enumerate(g):
             for gx, bit in enumerate(row):
                 if bit == "#":
-                    cv.rect(cx + gx * scale, y + gy * scale, scale, scale, c)
-                    if bold:
-                        cv.rect(cx + gx * scale + scale * 0.6, y + gy * scale,
-                                scale, scale, c)
+                    _glyph_pixel(cv, cx + gx * scale, y + gy * scale,
+                                 scale, c, bold)
         cx += (5 + tracking) * scale
     return cx - x
 
