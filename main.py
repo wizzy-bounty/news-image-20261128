@@ -467,10 +467,11 @@ MEDIUM = [
      "CULT LEADER GUILTY OVER 123 DEATHS",
      "Mackenzie convicted over Shakahola deaths.",
      "BBC", "shield", "123", (54, 31)),
-    (9, "UGANDA", "CONFIRMED",
-     "FIRST MRNA EBOLA TRIAL IN AFRICA",
-     "Bundibugyo strain has no approved vaccine.",
-     "AFRICANEWS", "virus", "1ST", (53, 29)),
+    (9, "DR CONGO", "OFFICIAL",
+     "EBOLA CASES PASS 12,000, UN SAYS",
+     "Figures reported Saturday: 12,000+ confirmed cases and "
+     "5,904 deaths in the epidemic.",
+     "UN", "virus", "12,000", (52, 32)),
     (10, "PERU", "CONFIRMED",
      "HELICOPTER CRASH KILLS EIGHT",
      "Pilot the sole survivor in VRAEM valley.",
@@ -511,7 +512,7 @@ ALSO = [
     ("FOOTBALL", "Sima scores 5 in 38 minutes for Lens"),
     ("RUGBY", "Wales beat Japan 40-10 at Twickenham"),
     ("FOOTBALL", "Palmeiras win 4th Copa Libertadores"),
-    ("BASEBALL", "Blue Jays' record $115M reliever deal"),
+    ("FOOTBALL", "Brentford win 4-0 at Man United"),
 ]
 DATE_CHECK = [
     ("SPAIN ELECTION", "voting is Sunday 29 Nov"),
